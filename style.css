@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:linear-gradient(180deg,#071016,#021016);color:#e6f6ff}
+header{display:flex;justify-content:space-between;padding:8px 12px}
+main{display:flex;gap:12px;padding:12px;max-width:1300px;margin:auto}
+.panel{width:260px;background:rgba(255,255,255,0.02);padding:12px;border-radius:8px}
+.viewport{flex:1;display:flex;justify-content:center;align-items:center}
+#gameArea{width:100%;height:720px;position:relative;overflow:hidden;border-radius:10px;background:#0d1a21}
+#camera{position:absolute;width:2000px;height:1500px;background:#202830}
+.player{position:absolute;width:36px;height:48px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700}
+.player{background:#ff6b6b;color:#040404}
+.player.impostor{background:#7928ff;color:#fff}
+.room{position:absolute;border-radius:8px;padding:6px;color:#fff;opacity:0.9}
+.room#cafeteria{left:100px;top:100px;width:600px;height:400px;background:#2b3a3f}
+.room#medbay{left:900px;top:200px;width:300px;height:250px;background:#223a2f}
+.room#electrical{left:300px;top:750px;width:300px;height:300px;background:#3a2b3a}
+.room#storage{left:800px;top:900px;width:600px;height:400px;background:#2d2b3a}
+.room#admin{left:1450px;top:550px;width:300px;height:250px;background:#2b2f3a}
+.wall{position:absolute;background:#111;border-radius:2px}
+.task{position:absolute;width:48px;height:36px;background:#00d9ff;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#032}
+.corpse{position:absolute;width:36px;height:48px;background:#222;border-radius:8px}
+#minimap{position:absolute;right:8px;bottom:8px;width:220px;height:170px;background:rgba(0,0,0,0.3);border-radius:8px;padding:6px}
+#hud{position:absolute;left:8px;top:8px;background:rgba(0,0,0,0.25);padding:8px;border-radius:8px}
+.overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.hidden{display:none}
+.card{background:#07121a;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04)}
+.skills{display:flex;gap:6px}
+.skins{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.skins div{width:28px;height:28px;border-radius:6px;cursor:pointer;border:2px solid rgba(255,255,255,0.03)}
+.chatBox{height:160px;background:#07131a;border-radius:6px;padding:8px;overflow:auto;margin-bottom:6px}
+#chatInput{width:100%;padding:8px;border-radius:6px;border:none;background:#0b1720;color:#fff}
+footer{text-align:center;padding:8px;color:#9fb3c8}
+button{cursor:pointer;border:none;padding:8px 10px;border-radius:6px;background:linear-gradient(90deg,#ff6b6b,#06b6d4);color:#041018;font-weight:700}
+.small{padding:6px 8px;font-size:13px}
